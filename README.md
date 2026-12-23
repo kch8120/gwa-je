@@ -9,10 +9,10 @@
 <summary> <b>건강상태기록</b> </summary>
     &emsp;&emsp;&emsp;건강상태를 쉽게 기록합니다.<br>
     
-&emsp;&emsp;&emsp;![alt text](image-1.png)<br><br>
+&emsp;&emsp;&emsp;(기록 창)<br><br>
     &emsp;&emsp;&emsp;기록을 하면 코인이 주어집니다.<br>
     
-&emsp;&emsp;&emsp;![alt text](image-2.png)
+&emsp;&emsp;&emsp;(코인 얻는 사진)
 </details>
 <details>
 <summary> <b>상점</b> </summary>
