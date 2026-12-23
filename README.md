@@ -1,56 +1,40 @@
 # Commit Health
 
-> ### <b>**Commit Health는 건강한 생활 습관을 기록하고 캐릭터를 성장시키는 개인 건강 관리 서비스입니다.**</b>
+> **건강한 생활 습관을 기록하고, 캐릭터를 성장시키며, 친구들과 함께 건강한 일상을 만들어 가는 개인 건강 관리 서비스입니다.**
 
-### 
-<h4>
-<details>
-<summary><b>주요 기능</b></summary>
-<br>
-<blockquote>
-<details>
-    <summary> <b>건강상태기록</b> </summary>
-    <br>
-    &emsp;&emsp;&emsp;건강상태를 기록합니다.<br><br>
-    &emsp;&emsp;&emsp;기록을 하면 코인이 주어집니다.<br><br>
-</details>
-<details>
-<summary> <b>상점</b> </summary>
-<br>
-    &emsp;&emsp;&emsp;얻은 코인으로 상점에서 장신구나 가구를 구매할 수 있습니다.<br><br>
-    &emsp;&emsp;&emsp;구매한 장신구와 가구는 실제 화면에 적용할 수 있습니다.<br><br>
-</details>
-<details>
-<summary> <b>친구</b> </summary>
-<br>
-    &emsp;&emsp;&emsp;친구를 추가하면 친구가 기록을 했는 지와 친구의 방을 볼 수 있습니다.<br><br>
-    &emsp;&emsp;&emsp;친구에게 코인을 선물할 수도 있습니다.<br><br>
-</details>
-</blockquote>
-</details>
+## 프로젝트 소개
 
-<details>
-<summary> <b>기술 스택</b> </summary>
-<blockquote>
-    &emsp;&emsp;&emsp;프론트엔드 : Next.js<br>
-    
-&emsp;&emsp;&emsp;백엔드 : NestJS<br>
-    &emsp;&emsp;&emsp;데이터베이스 : PostgreSQL/Prisma
-</blockquote>
-</details>
+**Commit Health**는 사용자의 건강한 생활 습관을 기록하고, 이를 게임 요소와 결합하여 지속적인 건강 관리를 돕는 서비스입니다.
 
-<details>
-<summary> <b>사용 방법</b> </summary>
-<blockquote>
-    &emsp;&emsp;&emsp;Commit Health는 별도의 설치 없이 다음 링크에서 이용 가능합니다!!
-    <br>
-    &emsp;&emsp;&emsp;Commit Health 이용하러 가기 : https://commit-health.vercel.app/
-</blockquote>
-</details>
+사용자는 자신의 건강 상태와 생활 습관을 기록하여 코인을 획득할 수 있으며, 획득한 코인으로 상점에서 다양한 아이템을 구매하고 자신만의 캐릭터와 공간을 꾸밀 수 있습니다.
 
-<details>
-<summary> <b>라이선스</b> </summary>
-<blockquote>
-    &emsp;&emsp;&emsp;Commit Health는 MIT License를 사용합니다.
-</blockquote>
-</details>
+또한 친구 시스템을 통해 다른 사용자와 교류하고, 건강 관리 경험을 공유하며 함께 건강한 생활 습관을 만들어 나갈 수 있습니다.
+
+단순히 건강 상태를 기록하는 것에서 그치지 않고, 기록과 보상을 통한 동기 부여로 꾸준한 건강 관리를 유도하는 것을 목표로 합니다.
+
+## 주요 기능
+
+### 1. 건강 상태 기록
+- 자신의 건강 상태와 생활 습관 기록
+- 기록 활동을 통한 코인 획득
+- 지속적인 건강 관리 기록 축적
+
+### 2. 캐릭터 성장 및 커스터마이징
+- 건강 관리 활동을 통해 획득한 코인으로 캐릭터 성장
+- 다양한 장신구 아이템을 활용한 캐릭터 꾸미기
+- 구매한 아이템을 캐릭터에 적용하여 개성 표현
+
+### 3. 아이템 상점
+- 코인을 사용하여 다양한 장신구 및 가구 구매
+- 구매한 아이템을 보유하고 원하는 아이템 선택
+- 가구 아이템을 활용한 개인 공간 꾸미기
+
+### 4. 친구 시스템
+- 다른 사용자와 친구 관계 형성
+- 친구들과 서로의 활동을 공유하고 교류
+- 함께 건강한 생활 습관을 만들어 나갈 수 있는 커뮤니티 환경 제공
+
+### 5. 3D 메인 대시보드
+- 3D 기숙사 공간을 활용한 메인 화면
+- 캐릭터와 공간을 중심으로 한 서비스 경험
+- 주요 기능으로 이동할 수 있는 메뉴 제공
