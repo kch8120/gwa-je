@@ -6,6 +6,7 @@
 <h4>
 <details>
 <summary><b>주요 기능</b></summary>
+<br>
 <blockquote>
 <details>
     <summary> <b>건강상태기록</b> </summary>
@@ -43,7 +44,7 @@
 <blockquote>
     &emsp;&emsp;&emsp;Commit Health는 별도의 설치 없이 다음 링크에서 이용 가능합니다!!
     <br>
-    &emsp;&emsp;&emsp;[Commit Health 이용하러 가기](https://commit-health.vercel.app/)
+    &emsp;&emsp;&emsp;Commit Health 이용하러 가기 : https://commit-health.vercel.app/
 </blockquote>
 </details>
 
